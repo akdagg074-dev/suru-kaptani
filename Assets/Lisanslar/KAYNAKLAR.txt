@@ -4,9 +4,6 @@ Hazır görsel, ses ve yazı tipleri internetten ücretsiz ve izinli kaynaklarda
 Lisans metinleri bu klasördedir.
 
 GÖRSELLER
-- Balıklar ve deniz canlıları (Kaptan, 7 balık türü, kelebek balığı, ahtapot, kaplumbağa,
-  denizanası, köpekbalığı): Adobe Illustrator'da yapay zekâ (Claude) ile çizildi.
-  Illustrator dosyaları (kaptan_sade.ai, deniz_canlilari_sade.ai): 06_Logo_ve_Kaynaklar/Karakter_Cizimleri
 - Deniz dibi, yosun ve baloncuklar: Kenney, Fish Pack 2.0 (CC0)
   https://opengameart.org/content/fish-pack-0
 - Arayüz parçaları: Kenney, UI Pack 2.0 (CC0)
@@ -39,9 +36,3 @@ YAZI TİPİ
 LOGO
 - İstanbul Akvaryum, kurumsal kimlik sayfası. Yalnızca eğitim amacıyla kullanılmıştır.
   https://www.istanbulakvaryum.com/kurumsal/logo-kurumsal-kimlik
-
-YAPAY ZEKÂ
-Aşağıdakiler yapay zekâ (Claude) yardımıyla hazırlanmıştır:
-- Oyunun C# kodları ve sahne kurulumu
-- Balık ve deniz canlısı çizimleri (yukarıda GÖRSELLER bölümünde)
-- Hikâye metinleri, bilgi soruları, tür bilgileri ve bölüm düzenleri

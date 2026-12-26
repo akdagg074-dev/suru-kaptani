@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Sürü Kaptanı</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #0b3a5c; font-family: sans-serif; }
+    /* Oyun 16:9 oranını koruyarak pencereye sığar */
+    #oyun { position: absolute; inset: 0; margin: auto; width: min(100vw, 177.78vh); height: min(100vh, 56.25vw); display: block; outline: none; background: #0b3a5c; }
+    #yukleme { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; font-size: 20px; gap: 14px; }
+    #cubuk { width: min(60vw, 420px); height: 14px; border-radius: 7px; background: rgba(255,255,255,.2); overflow: hidden; }
+    #dolgu { width: 0; height: 100%; background: #ffd24a; }
+    #tamEkran { position: absolute; right: 10px; bottom: 10px; display: none; border: 0; border-radius: 6px; padding: 6px 10px; color: #fff; background: rgba(0,0,0,.35); cursor: pointer; }
+    :fullscreen #tamEkran { display: none !important; }
+  </style>
+</head>
+<body>
+  <canvas id="oyun" tabindex="-1"></canvas>
+  <div id="yukleme">Sürü Kaptanı yükleniyor...<div id="cubuk"><div id="dolgu"></div></div></div>
+  <button id="tamEkran">Tam ekran</button>
+  <script>
+    const tuval = document.querySelector("#oyun");
+    const yukleme = document.querySelector("#yukleme");
+    const dugme = document.querySelector("#tamEkran");
+    const s = document.createElement("script");
+    s.src = "Build/01_Build_Web.loader.js";
+    s.onload = () => createUnityInstance(tuval, {
+      dataUrl: "Build/01_Build_Web.data.unityweb",
+      frameworkUrl: "Build/01_Build_Web.framework.js.unityweb",
+      codeUrl: "Build/01_Build_Web.wasm.unityweb",
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: "Oyunlastirma Final",
+      productName: "Suru Kaptani",
+      productVersion: "1.0",
+      autoSyncPersistentDataPath: true
+    }, p => document.querySelector("#dolgu").style.width = 100 * p + "%").then(oyun => {
+      yukleme.remove();
+      dugme.style.display = "block";
+      dugme.onclick = () => { oyun.SetFullscreen(1); tuval.focus(); };
+      tuval.focus();
+    }).catch(h => yukleme.textContent = "Oyun açılamadı: " + h);
+    document.body.appendChild(s);
+  </script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+Sahneleri ve prefabları ilk kurarken kullanılan editör kodları. Oyunun çalışması için gerekli değil.
+Assets/Scripts/Editor içine geri konup "Suru Kaptani/Her Seyi Yeniden Kur" çalıştırılırsa
+sahnelerde elle yapılan BÜTÜN değişiklikler silinir.

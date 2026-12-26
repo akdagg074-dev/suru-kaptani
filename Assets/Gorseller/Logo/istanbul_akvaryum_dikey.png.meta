@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 7a7725e3ae3cf564bb37e48cbfe9bfe3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6574399882268947690
+    second: istanbul_akvaryum_dikey_0
+  - first:
+      213: 7655933543322170400
+    second: istanbul_akvaryum_dikey_1
+  - first:
+      213: -3003876253339778164
+    second: istanbul_akvaryum_dikey_2
+  - first:
+      213: -6969649674987026338
+    second: istanbul_akvaryum_dikey_3
+  - first:
+      213: -2083393455803286729
+    second: istanbul_akvaryum_dikey_4
+  - first:
+      213: -6741919892451606250
+    second: istanbul_akvaryum_dikey_5
+  - first:
+      213: 6709704439373886699
+    second: istanbul_akvaryum_dikey_6
+  - first:
+      213: 6461888861765617906
+    second: istanbul_akvaryum_dikey_7
+  - first:
+      213: -1568928087130958974
+    second: istanbul_akvaryum_dikey_8
+  - first:
+      213: 484371564093688499
+    second: istanbul_akvaryum_dikey_9
+  - first:
+      213: -7391001887595241323
+    second: istanbul_akvaryum_dikey_10
+  - first:
+      213: -7619846201914581166
+    second: istanbul_akvaryum_dikey_11
+  - first:
+      213: 581475041497428806
+    second: istanbul_akvaryum_dikey_12
+  - first:
+      213: 8819482086446996394
+    second: istanbul_akvaryum_dikey_13
+  - first:
+      213: 232054635516635501
+    second: istanbul_akvaryum_dikey_14
+  - first:
+      213: 7848701995265944430
+    second: istanbul_akvaryum_dikey_15
+  - first:
+      213: -178206043804774264
+    second: istanbul_akvaryum_dikey_16
+  - first:
+      213: -5105744041003785601
+    second: istanbul_akvaryum_dikey_17
+  - first:
+      213: -4570894718719565115
+    second: istanbul_akvaryum_dikey_18
+  - first:
+      213: 7586439954159577416
+    second: istanbul_akvaryum_dikey_19
+  - first:
+      213: -5179488131252493355
+    second: istanbul_akvaryum_dikey_20
+  - first:
+      213: 3697993084568432817
+    second: istanbul_akvaryum_dikey_21
+  - first:
+      213: 7910494797729805581
+    second: istanbul_akvaryum_dikey_22
+  - first:
+      213: -1448127287076359290
+    second: istanbul_akvaryum_dikey_23
+  - first:
+      213: -1768702131275005737
+    second: istanbul_akvaryum_dikey_24
+  - first:
+      213: -2947508621938097590
+    second: istanbul_akvaryum_dikey_25
+  - first:
+      213: -7935272691292311899
+    second: istanbul_akvaryum_dikey_26
+  - first:
+      213: -1214170755343701339
+    second: istanbul_akvaryum_dikey_27
+  - first:
+      213: 7361427898504866340
+    second: istanbul_akvaryum_dikey_28
+  - first:
+      213: 4149581117021018844
+    second: istanbul_akvaryum_dikey_29
+  - first:
+      213: 4836531409109019808
+    second: istanbul_akvaryum_dikey_30
+  - first:
+      213: -7459194441121282493
+    second: istanbul_akvaryum_dikey_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_0
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 201
+        width: 118
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b4df5c32a03c4a0800000000000000
+      internalID: -6574399882268947690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 180
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02437b9aef65f3a60800000000000000
+      internalID: 7655933543322170400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_2
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 143
+        width: 11
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83837a76761056d0800000000000000
+      internalID: -3003876253339778164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_3
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 142
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e584b712c84d64f90800000000000000
+      internalID: -6969649674987026338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_4
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 143
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73bb873b0bc4613e0800000000000000
+      internalID: -2083393455803286729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_5
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 142
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611484af393ef62a0800000000000000
+      internalID: -6741919892451606250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_6
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 143
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4fdb853a8ad1d50800000000000000
+      internalID: 6709704439373886699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_7
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 142
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8c797eead3da950800000000000000
+      internalID: 6461888861765617906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_8
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 142
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2831d60a73c0a3ae0800000000000000
+      internalID: -1568928087130958974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_9
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 143
+        width: 11
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3baca190f55d8b600800000000000000
+      internalID: 484371564093688499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_10
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 73
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590e4a341f2ed6990800000000000000
+      internalID: -7391001887595241323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_11
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 74
+        width: 45
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f95c3404ed04690800000000000000
+      internalID: -7619846201914581166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_12
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 74
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643b53e2870d11800800000000000000
+      internalID: 581475041497428806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_13
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 73
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab1891ea38156a70800000000000000
+      internalID: 8819482086446996394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_14
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 74
+        width: 24
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69a376267c683300800000000000000
+      internalID: 232054635516635501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_15
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 55
+        width: 44
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6be9b761e03cec60800000000000000
+      internalID: 7848701995265944430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_16
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 73
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880503e1c82e68df0800000000000000
+      internalID: -178206043804774264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_17
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 74
+        width: 74
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72e6e998d0c429b0800000000000000
+      internalID: -5105744041003785601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_18
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 35
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2e201987be090c0800000000000000
+      internalID: -4570894718719565115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_19
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 35
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849238191f2784960800000000000000
+      internalID: 7586439954159577416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_20
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 31
+        width: 43
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3e75a9cf2ce18b0800000000000000
+      internalID: -5179488131252493355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_21
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 43
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b07d8b1e19e15330800000000000000
+      internalID: 3697993084568432817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_22
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 35
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05b2406b19b7cd60800000000000000
+      internalID: 7910494797729805581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_23
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 35
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6837348a7e737ebe0800000000000000
+      internalID: -1448127287076359290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_24
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 35
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d080e758ce4477e0800000000000000
+      internalID: -1768702131275005737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_25
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 35
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a428af066885817d0800000000000000
+      internalID: -2947508621938097590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_26
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 35
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aee9a7b78f30e190800000000000000
+      internalID: -7935272691292311899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_27
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 35
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa22178126662fe0800000000000000
+      internalID: -1214170755343701339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_28
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 31
+        width: 63
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a6802dbab092660800000000000000
+      internalID: 7361427898504866340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_29
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 35
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdad4be5a06469930800000000000000
+      internalID: 4149581117021018844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_30
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 35
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac66f801bfce1340800000000000000
+      internalID: 4836531409109019808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_dikey_31
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 35
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346c5622d2e9b7890800000000000000
+      internalID: -7459194441121282493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      istanbul_akvaryum_dikey_0: -6574399882268947690
+      istanbul_akvaryum_dikey_1: 7655933543322170400
+      istanbul_akvaryum_dikey_10: -7391001887595241323
+      istanbul_akvaryum_dikey_11: -7619846201914581166
+      istanbul_akvaryum_dikey_12: 581475041497428806
+      istanbul_akvaryum_dikey_13: 8819482086446996394
+      istanbul_akvaryum_dikey_14: 232054635516635501
+      istanbul_akvaryum_dikey_15: 7848701995265944430
+      istanbul_akvaryum_dikey_16: -178206043804774264
+      istanbul_akvaryum_dikey_17: -5105744041003785601
+      istanbul_akvaryum_dikey_18: -4570894718719565115
+      istanbul_akvaryum_dikey_19: 7586439954159577416
+      istanbul_akvaryum_dikey_2: -3003876253339778164
+      istanbul_akvaryum_dikey_20: -5179488131252493355
+      istanbul_akvaryum_dikey_21: 3697993084568432817
+      istanbul_akvaryum_dikey_22: 7910494797729805581
+      istanbul_akvaryum_dikey_23: -1448127287076359290
+      istanbul_akvaryum_dikey_24: -1768702131275005737
+      istanbul_akvaryum_dikey_25: -2947508621938097590
+      istanbul_akvaryum_dikey_26: -7935272691292311899
+      istanbul_akvaryum_dikey_27: -1214170755343701339
+      istanbul_akvaryum_dikey_28: 7361427898504866340
+      istanbul_akvaryum_dikey_29: 4149581117021018844
+      istanbul_akvaryum_dikey_3: -6969649674987026338
+      istanbul_akvaryum_dikey_30: 4836531409109019808
+      istanbul_akvaryum_dikey_31: -7459194441121282493
+      istanbul_akvaryum_dikey_4: -2083393455803286729
+      istanbul_akvaryum_dikey_5: -6741919892451606250
+      istanbul_akvaryum_dikey_6: 6709704439373886699
+      istanbul_akvaryum_dikey_7: 6461888861765617906
+      istanbul_akvaryum_dikey_8: -1568928087130958974
+      istanbul_akvaryum_dikey_9: 484371564093688499
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

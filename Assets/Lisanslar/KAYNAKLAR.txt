@@ -1,0 +1,47 @@
+SÜRÜ KAPTANI - KULLANILAN HAZIR KAYNAKLAR
+
+Hazır görsel, ses ve yazı tipleri internetten ücretsiz ve izinli kaynaklardan alınmıştır.
+Lisans metinleri bu klasördedir.
+
+GÖRSELLER
+- Balıklar ve deniz canlıları (Kaptan, 7 balık türü, kelebek balığı, ahtapot, kaplumbağa,
+  denizanası, köpekbalığı): Adobe Illustrator'da yapay zekâ (Claude) ile çizildi.
+  Illustrator dosyaları (kaptan_ornek.ai, deniz_canlilari.ai): 06_Logo_ve_Kaynaklar/Karakter_Cizimleri
+- Deniz dibi, yosun ve baloncuklar: Kenney, Fish Pack 2.0 (CC0)
+  https://opengameart.org/content/fish-pack-0
+- Arayüz parçaları: Kenney, UI Pack 2.0 (CC0)
+  https://opengameart.org/content/ui-pack
+- Buton ikonları: Kenney, Game Icons (CC0)
+  https://opengameart.org/content/game-icons
+- Parçacık efektleri: Kenney, Particle Pack (CC0). Siyah arka planları saydama çevrildi.
+  https://opengameart.org/content/particle-pack-80-sprites
+- Çöpler, mercan ve rozet ikonları: Twemoji (CC BY 4.0)
+  Telif: X Corp ve katkıda bulunanlar. PNG'ye çevrildi.
+  https://github.com/jdecked/twemoji
+
+MÜZİK
+- Underwater Theme ve Underwater Theme II: Cleyton Kauffman (CC0)
+  https://opengameart.org (sanatçı: Cleyton Kauffman)
+- Aquaria: cynicmusic (CC0)
+  https://opengameart.org (sanatçı: cynicmusic)
+
+SES EFEKTLERİ
+- Interface Sounds, UI Pack sesleri ve 85 Short Music Jingles: Kenney (CC0)
+  https://opengameart.org/content/interface-sounds
+  https://opengameart.org/content/85-short-music-jingles
+- 100 CC0 SFX: rubberduck (CC0)
+  https://opengameart.org/content/100-cc0-sfx
+
+YAZI TİPİ
+- Baloo 2: Ek Type (SIL Open Font License 1.1)
+  https://github.com/EkType/Baloo2
+
+LOGO
+- İstanbul Akvaryum, kurumsal kimlik sayfası. Yalnızca eğitim amacıyla kullanılmıştır.
+  https://www.istanbulakvaryum.com/kurumsal/logo-kurumsal-kimlik
+
+YAPAY ZEKÂ
+Aşağıdakiler yapay zekâ (Claude) yardımıyla hazırlanmıştır:
+- Oyunun C# kodları ve sahne kurulumu
+- Balık ve deniz canlısı çizimleri (yukarıda GÖRSELLER bölümünde)
+- Hikâye metinleri, bilgi soruları, tür bilgileri ve bölüm düzenleri

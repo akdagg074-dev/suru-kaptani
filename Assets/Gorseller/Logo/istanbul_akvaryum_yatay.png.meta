@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 00a0f5e8ab669f042a51231398f5ff5a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7798825527182395419
+    second: istanbul_akvaryum_yatay_0
+  - first:
+      213: -692120968083473139
+    second: istanbul_akvaryum_yatay_1
+  - first:
+      213: 8428837890973169294
+    second: istanbul_akvaryum_yatay_2
+  - first:
+      213: -7946482930168327054
+    second: istanbul_akvaryum_yatay_3
+  - first:
+      213: -9022642342029879427
+    second: istanbul_akvaryum_yatay_4
+  - first:
+      213: 2121778100216665854
+    second: istanbul_akvaryum_yatay_5
+  - first:
+      213: -3641761229894766012
+    second: istanbul_akvaryum_yatay_6
+  - first:
+      213: 2923197233634216172
+    second: istanbul_akvaryum_yatay_7
+  - first:
+      213: 6546235578424841541
+    second: istanbul_akvaryum_yatay_8
+  - first:
+      213: 5008244844392794389
+    second: istanbul_akvaryum_yatay_9
+  - first:
+      213: 4846351355677280774
+    second: istanbul_akvaryum_yatay_10
+  - first:
+      213: 953501133114309309
+    second: istanbul_akvaryum_yatay_11
+  - first:
+      213: 1566458968178221511
+    second: istanbul_akvaryum_yatay_12
+  - first:
+      213: 65589069054872432
+    second: istanbul_akvaryum_yatay_13
+  - first:
+      213: 2552174585784281995
+    second: istanbul_akvaryum_yatay_14
+  - first:
+      213: -7400979261404832703
+    second: istanbul_akvaryum_yatay_15
+  - first:
+      213: 568378226302084735
+    second: istanbul_akvaryum_yatay_16
+  - first:
+      213: 6698588432581635052
+    second: istanbul_akvaryum_yatay_17
+  - first:
+      213: 7636067159737359245
+    second: istanbul_akvaryum_yatay_18
+  - first:
+      213: -6123166932720009913
+    second: istanbul_akvaryum_yatay_19
+  - first:
+      213: 2316818526816753461
+    second: istanbul_akvaryum_yatay_20
+  - first:
+      213: 5319687157426347496
+    second: istanbul_akvaryum_yatay_21
+  - first:
+      213: -7164783062513699520
+    second: istanbul_akvaryum_yatay_22
+  - first:
+      213: 4247981440076367972
+    second: istanbul_akvaryum_yatay_23
+  - first:
+      213: 6978520708644580263
+    second: istanbul_akvaryum_yatay_24
+  - first:
+      213: -8875428831293436561
+    second: istanbul_akvaryum_yatay_25
+  - first:
+      213: -7058361555348185123
+    second: istanbul_akvaryum_yatay_26
+  - first:
+      213: -7831479274739097842
+    second: istanbul_akvaryum_yatay_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 87
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1884fc3f7efa3c60800000000000000
+      internalID: 7798825527182395419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 101
+        width: 10
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0df8c385a71566f0800000000000000
+      internalID: -692120968083473139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_2
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 100
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86fec8676f39f470800000000000000
+      internalID: 8428837890973169294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_3
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 101
+        width: 14
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2749c9590eb68b190800000000000000
+      internalID: -7946482930168327054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 100
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7719eb089229c280800000000000000
+      internalID: -9022642342029879427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_5
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 101
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef61e93c0f1127d10800000000000000
+      internalID: 2121778100216665854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_6
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 100
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442355fc47dd57dc0800000000000000
+      internalID: -3641761229894766012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 100
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce80c2f6568419820800000000000000
+      internalID: 2923197233634216172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_8
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 101
+        width: 9
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545590c3396e8da50800000000000000
+      internalID: 6546235578424841541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_9
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 100
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519c632b62cd08540800000000000000
+      internalID: 5008244844392794389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_10
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 101
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a80e381e2b14340800000000000000
+      internalID: 4846351355677280774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_11
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 101
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbaf53c8a348b3d00800000000000000
+      internalID: 953501133114309309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_12
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 100
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1ec71d12e2db510800000000000000
+      internalID: 1566458968178221511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_13
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 101
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b0a2a29e409e000800000000000000
+      internalID: 65589069054872432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_14
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 91
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ba37683452b6320800000000000000
+      internalID: 2552174585784281995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_15
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 100
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c9ee5e2907a4990800000000000000
+      internalID: -7400979261404832703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_16
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 101
+        width: 41
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f766dc44cf843e700800000000000000
+      internalID: 568378226302084735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_17
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 76
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceba19450ba26fc50800000000000000
+      internalID: 6698588432581635052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_18
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 76
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bdb29cf92c8f960800000000000000
+      internalID: 7636067159737359245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_19
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 73
+        width: 38
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d3ecadd14260ba0800000000000000
+      internalID: -6123166932720009913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_20
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 76
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537d4f3dc2ef62020800000000000000
+      internalID: 2316818526816753461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_21
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 76
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edda96e84353d940800000000000000
+      internalID: 5319687157426347496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_22
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 76
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045b22ae3c3919c90800000000000000
+      internalID: -7164783062513699520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_23
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 76
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468443cec9cd3fa30800000000000000
+      internalID: 4247981440076367972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_24
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 76
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aba7785c9fa8d060800000000000000
+      internalID: 6978520708644580263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_25
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 73
+        width: 57
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d8e71808424d480800000000000000
+      internalID: -8875428831293436561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_26
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 76
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf923def89ab0e90800000000000000
+      internalID: -7058361555348185123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: istanbul_akvaryum_yatay_27
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 76
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f9753b71ff05390800000000000000
+      internalID: -7831479274739097842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      istanbul_akvaryum_yatay_0: 7798825527182395419
+      istanbul_akvaryum_yatay_1: -692120968083473139
+      istanbul_akvaryum_yatay_10: 4846351355677280774
+      istanbul_akvaryum_yatay_11: 953501133114309309
+      istanbul_akvaryum_yatay_12: 1566458968178221511
+      istanbul_akvaryum_yatay_13: 65589069054872432
+      istanbul_akvaryum_yatay_14: 2552174585784281995
+      istanbul_akvaryum_yatay_15: -7400979261404832703
+      istanbul_akvaryum_yatay_16: 568378226302084735
+      istanbul_akvaryum_yatay_17: 6698588432581635052
+      istanbul_akvaryum_yatay_18: 7636067159737359245
+      istanbul_akvaryum_yatay_19: -6123166932720009913
+      istanbul_akvaryum_yatay_2: 8428837890973169294
+      istanbul_akvaryum_yatay_20: 2316818526816753461
+      istanbul_akvaryum_yatay_21: 5319687157426347496
+      istanbul_akvaryum_yatay_22: -7164783062513699520
+      istanbul_akvaryum_yatay_23: 4247981440076367972
+      istanbul_akvaryum_yatay_24: 6978520708644580263
+      istanbul_akvaryum_yatay_25: -8875428831293436561
+      istanbul_akvaryum_yatay_26: -7058361555348185123
+      istanbul_akvaryum_yatay_27: -7831479274739097842
+      istanbul_akvaryum_yatay_3: -7946482930168327054
+      istanbul_akvaryum_yatay_4: -9022642342029879427
+      istanbul_akvaryum_yatay_5: 2121778100216665854
+      istanbul_akvaryum_yatay_6: -3641761229894766012
+      istanbul_akvaryum_yatay_7: 2923197233634216172
+      istanbul_akvaryum_yatay_8: 6546235578424841541
+      istanbul_akvaryum_yatay_9: 5008244844392794389
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

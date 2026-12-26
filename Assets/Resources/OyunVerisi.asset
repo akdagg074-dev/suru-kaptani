@@ -1,0 +1,312 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5b388c0feb688648a18e9f6420df1a5, type: 3}
+  m_Name: OyunVerisi
+  m_EditorClassIdentifier: Assembly-CSharp::OyunVerisi
+  bolumler:
+  - ad: Karadeniz
+    altBaslik: 1. Durak
+    sahne: Bolum1
+    simge: {fileID: 21300000, guid: 1651bb55fc37d144a85b1ee6ffc75396, type: 3}
+    renk: {r: 0.16, g: 0.5, b: 0.72, a: 1}
+    muzik: {fileID: 8300000, guid: 218cf1f4b7a3ca941a9db689085bc012, type: 3}
+    muzikHizi: 1
+    hedefBalik: 5
+    enerjiAzalmasi: 1
+    zorluk: 1
+    yeniOge: "Denizanalar\u0131na dikkat et!"
+    hikaye:
+    - "Bir y\u0131l \xF6nce k\xFC\xE7\xFCk bir bal\u0131k, a\u011Flara dolanm\u0131\u015F
+      halde bulundu. \u0130stanbul Akvaryum ekibi onu iyile\u015Ftirip denize geri
+      b\u0131rakt\u0131. Ad\u0131n\u0131 da <b>Kaptan</b> koydular."
+    - "D\xFCn gece b\xFCy\xFCk bir f\u0131rt\u0131na k\u0131y\u0131daki b\xFCt\xFCn
+      \xE7\xF6pleri denize ta\u015F\u0131d\u0131. Bal\u0131klar yollar\u0131n\u0131
+      kaybetti, s\xFCr\xFCler da\u011F\u0131ld\u0131."
+    - "<b>Dede Kaplumba\u011Fa:</b> Kaptan, ekip \xFC\xE7 denize birer tedavi istasyonu
+      kurdu. Yolu bilen tek ki\u015Fi sensin. Arkada\u015Flar\u0131n\u0131 topla
+      ve onlar\u0131 istasyona g\xF6t\xFCr!"
+    ilkBalikSozu: "Harika! \u015Eimdi s\xFCr\xFCy\xFC istasyona g\xF6t\xFCr. Kalabal\u0131k
+      s\xFCr\xFC \xE7ok puan demek ama korumak da zorla\u015F\u0131r."
+    hedefSozu: "Hedefe ula\u015Ft\u0131n! <b>Enter</b> ile yola devam edebilir ya
+      da kal\u0131p denizi tamamen temizleyebilirsin."
+    sorular:
+    - metin: "Karadeniz'de canl\u0131lar\u0131n \xE7o\u011Fu neden \xFCst katmanda
+        ya\u015Far?"
+      secenekler:
+      - Derinde oksijen yoktur
+      - "Derinde su \xE7ok s\u0131cakt\u0131r"
+      - "Derinde balina vard\u0131r"
+      dogru: 0
+      aciklama: "Karadeniz'in derin sular\u0131nda oksijen bulunmaz, zehirli hidrojen
+        s\xFClf\xFCr vard\u0131r."
+    - metin: "Denizanas\u0131nda a\u015Fa\u011F\u0131dakilerden hangisi vard\u0131r?"
+      secenekler:
+      - Beyin
+      - Kalp
+      - "Dokuna\xE7"
+      dogru: 2
+      aciklama: "Denizanalar\u0131n\u0131n beyni ve kalbi yoktur ama dokuna\xE7lar\u0131
+        vard\u0131r."
+    - metin: "Plajda \xE7\xF6p\xFCn\xFC atacak kutu bulamad\u0131n. Ne yapars\u0131n?"
+      secenekler:
+      - "Kuma g\xF6merim"
+      - "Yan\u0131mda g\xF6t\xFCr\xFCr\xFCm"
+      - "Denize b\u0131rak\u0131r\u0131m"
+      dogru: 1
+      aciklama: "Kuma g\xF6m\xFClen \xE7\xF6p de r\xFCzg\xE2r ve dalgayla denize
+        kar\u0131\u015F\u0131r."
+  - ad: Marmara
+    altBaslik: 2. Durak
+    sahne: Bolum2
+    simge: {fileID: 21300000, guid: e8c4866b4aa9e7343aa111e4588bdaf4, type: 3}
+    renk: {r: 0.1, g: 0.5, b: 0.55, a: 1}
+    muzik: {fileID: 8300000, guid: e460c253a9e33264a81957d739edafde, type: 3}
+    muzikHizi: 1
+    hedefBalik: 7
+    enerjiAzalmasi: 1.15
+    zorluk: 3
+    yeniOge: "M\xFCsilaj\u0131 ve lastikleri at\u0131l\u0131mla da\u011F\u0131t!"
+    hikaye:
+    - "Kaptan, Karadeniz'in so\u011Fuk sular\u0131ndan Bo\u011Faz'\u0131n ak\u0131nt\u0131s\u0131na
+      kap\u0131l\u0131p Marmara'ya ula\u015Ft\u0131. Ama burada su bulan\u0131kt\u0131."
+    - "<b>Dede Kaplumba\u011Fa:</b> Bu beyaz \xF6rt\xFCye <b>m\xFCsilaj</b> derler,
+      yani deniz salyas\u0131. Kirlilik ve \u0131s\u0131nan su onu b\xFCy\xFCt\xFCyor.
+      \u0130\xE7inde y\xFCzmek seni yorar."
+    - "<b>Dede Kaplumba\u011Fa:</b> H\u0131zla i\xE7inden ge\xE7ersen da\u011F\u0131l\u0131r.
+      Baz\u0131 dostlar\u0131n da lastiklere s\u0131k\u0131\u015Fm\u0131\u015F, onlar\u0131
+      da <b>at\u0131l\u0131mla</b> kurtarabilirsin!"
+    ilkBalikSozu: "Bo\u011Faz ak\u0131nt\u0131s\u0131 seni s\xFCr\xFCkleyebilir.
+      Ak\u0131nt\u0131y\u0131 arkana al\u0131rsan \xE7ok h\u0131zl\u0131 y\xFCzersin!"
+    hedefSozu: "Hedef tamam, Marmara nefes al\u0131yor! <b>Enter</b> ile Pasifik'e
+      ge\xE7ebilir ya da temizli\u011Fe devam edebilirsin."
+    sorular:
+    - metin: "M\xFCsilaj\u0131n (deniz salyas\u0131) artmas\u0131na ne sebep olur?"
+      secenekler:
+      - "\xC7ok bal\u0131k olmas\u0131"
+      - "Kirlilik ve \u0131s\u0131nan su"
+      - Gemi sesleri
+      dogru: 1
+      aciklama: "Kirlilik, durgun su ve s\u0131cakl\u0131k art\u0131\u015F\u0131
+        birle\u015Fince m\xFCsilaj \xE7o\u011Fal\u0131r."
+    - metin: "Ahtapotun ka\xE7 kalbi vard\u0131r?"
+      secenekler:
+      - Bir
+      - "\u0130ki"
+      - "\xDC\xE7"
+      dogru: 2
+      aciklama: "Ahtapotun \xFC\xE7 kalbi vard\u0131r ve kan\u0131 mavidir."
+    - metin: "Marmara'y\u0131 temiz tutmak i\xE7in evde ne yapabiliriz?"
+      secenekler:
+      - "At\u0131k ya\u011F\u0131 lavaboya d\xF6kmeyiz"
+      - "Muslu\u011Fu a\xE7\u0131k b\u0131rak\u0131r\u0131z"
+      - "Daha \xE7ok deterjan kullan\u0131r\u0131z"
+      dogru: 0
+      aciklama: "Lavaboya d\xF6k\xFClen ya\u011F suyu kirletir. At\u0131k ya\u011Flar
+        toplama noktas\u0131na g\xF6t\xFCr\xFClmelidir."
+  - ad: Pasifik
+    altBaslik: 3. Durak
+    sahne: Bolum3
+    simge: {fileID: 21300000, guid: 259cb213e3c4bb54f934e3338d811a92, type: 3}
+    renk: {r: 0.1, g: 0.28, b: 0.58, a: 1}
+    muzik: {fileID: 8300000, guid: e460c253a9e33264a81957d739edafde, type: 3}
+    muzikHizi: 1.15
+    hedefBalik: 9
+    enerjiAzalmasi: 1.3
+    zorluk: 5
+    yeniOge: "K\xF6pekbal\u0131\u011F\u0131na ve \xE7\xF6p girdab\u0131na dikkat
+      et!"
+    hikaye:
+    - "Uzun bir yolculu\u011Fun sonunda Kaptan, d\xFCnyan\u0131n en b\xFCy\xFCk okyanusuna
+      vard\u0131. Burada ak\u0131nt\u0131lar \xE7\xF6pleri bir araya topluyor."
+    - "<b>Dede Kaplumba\u011Fa:</b> \u0130\u015Fte <b>\xE7\xF6p girdab\u0131</b>.
+      Etraf\u0131nda d\xF6nen \xE7\xF6pleri toplarsan g\xFCc\xFCn\xFC kaybeder ve
+      da\u011F\u0131l\u0131r."
+    - "<b>Dede Kaplumba\u011Fa:</b> A\xE7 bir k\xF6pekbal\u0131\u011F\u0131 da buralarda
+      dola\u015F\u0131yor. K\xF6t\xFC de\u011Fil, sadece merakl\u0131 ama s\xFCr\xFCn
+      onu g\xF6r\xFCnce da\u011F\u0131l\u0131r. Son durak Kaptan, sana g\xFCveniyoruz!"
+    ilkBalikSozu: "K\xF6pekbal\u0131\u011F\u0131n\u0131n \xFCst\xFCnde \xFCnlem g\xF6r\xFCrsen
+      seni fark etmi\u015Ftir. At\u0131l ve uzakla\u015F!"
+    hedefSozu: "Ba\u015Fard\u0131n! <b>Enter</b> ile rotay\u0131 bitirebilir ya da
+      kalan dostlar\u0131n\u0131 da kurtarabilirsin."
+    sorular:
+    - metin: "B\xFCy\xFCk Pasifik \xC7\xF6p Alan\u0131 nas\u0131l olu\u015Ftu?"
+      secenekler:
+      - "Ak\u0131nt\u0131lar \xE7\xF6pleri toplad\u0131"
+      - "Bal\u0131klar ta\u015F\u0131d\u0131"
+      - "Volkan patlad\u0131"
+      dogru: 0
+      aciklama: "Okyanus ak\u0131nt\u0131lar\u0131, denize kar\u0131\u015Fan plastikleri
+        Hawaii ile Kaliforniya aras\u0131nda toplar."
+    - metin: "Deniz kaplumba\u011Fas\u0131 naylon po\u015Feti ne sanabilir?"
+      secenekler:
+      - Yosun topu
+      - "Denizanas\u0131"
+      - "Ta\u015F"
+      dogru: 1
+      aciklama: "Suda y\xFCzen po\u015Fet denizanas\u0131na benzer. Yutan kaplumba\u011Fa
+        hastalan\u0131r."
+    - metin: "Balon bal\u0131\u011F\u0131 nas\u0131l \u015Fi\u015Fer?"
+      secenekler:
+      - "Hava \xFCfleyerek"
+      - Su yutarak
+      - "\xC7ok yiyerek"
+      dogru: 1
+      aciklama: "Tehlike an\u0131nda h\u0131zla su yutar ve top gibi \u015Fi\u015Fer."
+  turler:
+  - ad: Hamsi
+    deniz: Karadeniz
+    bilgi: "Karadeniz'in simgesidir. B\xFCy\xFCk s\xFCr\xFCler halinde y\xFCzer ve
+      planktonla beslenir."
+    gorsel: {fileID: 21300000, guid: 5b91fe3414e1e3543b2518334d7d42d1, type: 3}
+    solaBakiyor: 0
+  - ad: "Y\u0131lan Bal\u0131\u011F\u0131"
+    deniz: Karadeniz
+    bilgi: "\xDCremek i\xE7in Avrupa k\u0131y\u0131lar\u0131ndan Sargasso Denizi'ne
+      kadar binlerce kilometre y\xFCzer."
+    gorsel: {fileID: 21300000, guid: 1beb55b9462f0ff469e9e3d3d0f3c5f0, type: 3}
+    solaBakiyor: 0
+  - ad: Barbun
+    deniz: Karadeniz
+    bilgi: "\xC7enesindeki iki b\u0131y\u0131kla kumu yoklay\u0131p yiyecek arar."
+    gorsel: {fileID: 21300000, guid: 348efc0000fe3a241a7d25986f1571e4, type: 3}
+    solaBakiyor: 0
+  - ad: Lapin
+    deniz: Marmara
+    bilgi: "Kayal\u0131k ve yosunlu k\u0131y\u0131larda ya\u015Far. Yuvay\u0131 erkek
+      bal\u0131k yapar ve korur."
+    gorsel: {fileID: 21300000, guid: d3c83bf7b080aec44838f2a3f36ea42f, type: 3}
+    solaBakiyor: 0
+  - ad: "Mercan Bal\u0131\u011F\u0131"
+    deniz: Marmara
+    bilgi: "G\xFC\xE7l\xFC di\u015Fleriyle kabuklu canl\u0131lar\u0131 k\u0131r\u0131p
+      yiyebilir."
+    gorsel: {fileID: 21300000, guid: 77366821a3107ab4684d74e9431995c7, type: 3}
+    solaBakiyor: 0
+  - ad: Ahtapot
+    deniz: Marmara
+    bilgi: "\xDC\xE7 kalbi vard\u0131r ve kan\u0131 mavidir. Tehlikede m\xFCrekkep
+      p\xFCsk\xFCrt\xFCr."
+    gorsel: {fileID: 21300000, guid: 2c0041f721c67ee4eb7c40c64b656cd4, type: 3}
+    solaBakiyor: 0
+  - ad: "Balon Bal\u0131\u011F\u0131"
+    deniz: Pasifik
+    bilgi: "Korkunca su yutarak kendini top gibi \u015Fi\u015Firir."
+    gorsel: {fileID: 21300000, guid: ce5740125548b074ca3f3a7a43dab043, type: 3}
+    solaBakiyor: 0
+  - ad: "Kelebek Bal\u0131\u011F\u0131"
+    deniz: Pasifik
+    bilgi: "Mercan resiflerinde ya\u015Far. Resif zarar g\xF6r\xFCrse yuvas\u0131z
+      kal\u0131r."
+    gorsel: {fileID: 21300000, guid: 259cb213e3c4bb54f934e3338d811a92, type: 3}
+    solaBakiyor: 1
+  - ad: "Deniz Kaplumba\u011Fas\u0131"
+    deniz: Pasifik
+    bilgi: "Suda y\xFCzen naylon po\u015Feti denizanas\u0131 san\u0131p yutabilir."
+    gorsel: {fileID: 21300000, guid: 57ee619ea14361345bca1d760d712c1b, type: 3}
+    solaBakiyor: 0
+  rozetler:
+  - id: ilk_kurtaris
+    ad: "\u0130lk Kurtar\u0131\u015F"
+    aciklama: "\u0130lk bal\u0131\u011F\u0131n\u0131 istasyona ula\u015Ft\u0131r"
+    ikon: {fileID: 21300000, guid: 4ba863cec03695343801245aefb90f13, type: 3}
+  - id: kalabalik_suru
+    ad: "Kalabal\u0131k S\xFCr\xFC"
+    aciklama: "Tek seferde 6 bal\u0131k teslim et"
+    ikon: {fileID: 21300000, guid: dfdfd44338f8261429ea6f9f10f3f895, type: 3}
+  - id: temiz_deniz
+    ad: Temiz Deniz
+    aciklama: "Bir b\xF6l\xFCmde b\xFCt\xFCn \xE7\xF6pleri topla"
+    ikon: {fileID: 21300000, guid: f81cfc879cfeddb47990d5f0f09b319a, type: 3}
+  - id: dokunulmaz
+    ad: Dokunulmaz
+    aciklama: "Bir b\xF6l\xFCm\xFC hi\xE7 \xE7arpmadan bitir"
+    ikon: {fileID: 21300000, guid: 901c4df600a1dbd48a8771feccde5adf, type: 3}
+  - id: cop_avcisi
+    ad: "\xC7\xF6p Avc\u0131s\u0131"
+    aciklama: "Toplam 100 \xE7\xF6p topla"
+    ikon: {fileID: 21300000, guid: 04d780f7dd8b19b43a3cd3cce7caeced, type: 3}
+  - id: su_bilgesi
+    ad: Su Bilgesi
+    aciklama: "Toplam 5 soruyu do\u011Fru cevapla"
+    ikon: {fileID: 21300000, guid: bb26e3d70af18c54a9de9a1e76efa816, type: 3}
+  - id: mavi_rota
+    ad: Mavi Rota
+    aciklama: "\xDC\xE7 dura\u011F\u0131 da tamamla"
+    ikon: {fileID: 21300000, guid: 1b805c1c0deefaa49b19ca36fc6b36e4, type: 3}
+  - id: seri
+    ad: "Sad\u0131k Dost"
+    aciklama: "3 g\xFCn \xFCst \xFCste g\xFCnl\xFCk g\xF6rev bitir"
+    ikon: {fileID: 21300000, guid: 59978e6f2e84f1f4e96237e70059f9a5, type: 3}
+  rutbeler:
+  - ad: "Acemi Y\xFCzge\xE7"
+    puan: 0
+  - ad: "K\u0131y\u0131 Kaptan\u0131"
+    puan: 2500
+  - ad: "Bo\u011Faz Kaptan\u0131"
+    puan: 7000
+  - ad: "Okyanus Kaptan\u0131"
+    puan: 14000
+  - ad: Deniz Efsanesi
+    puan: 25000
+  gorevler:
+  - tur: 0
+    metin: "25 \xE7\xF6p topla"
+    hedef: 25
+  - tur: 1
+    metin: "10 bal\u0131\u011F\u0131 istasyona ula\u015Ft\u0131r"
+    hedef: 10
+  - tur: 2
+    metin: "Tek seferde 5 bal\u0131k teslim et"
+    hedef: 5
+  - tur: 3
+    metin: "Bir dura\u011F\u0131 3 y\u0131ld\u0131zla bitir"
+    hedef: 1
+  - tur: 4
+    metin: "2 bilgi sorusunu do\u011Fru cevapla"
+    hedef: 2
+  gorunumler:
+  - {fileID: 21300000, guid: 551bb2f1fa395a14cb391ed54ec7155c, type: 3}
+  - {fileID: 21300000, guid: 348efc0000fe3a241a7d25986f1571e4, type: 3}
+  - {fileID: 21300000, guid: 5b91fe3414e1e3543b2518334d7d42d1, type: 3}
+  - {fileID: 21300000, guid: d3c83bf7b080aec44838f2a3f36ea42f, type: 3}
+  - {fileID: 21300000, guid: 77366821a3107ab4684d74e9431995c7, type: 3}
+  bitisHikayesi:
+  - "Pasifik'in son bal\u0131\u011F\u0131 da istasyona ula\u015Ft\u0131. Suyun alt\u0131nda
+    koca bir s\xFCr\xFC ay \u0131\u015F\u0131\u011F\u0131nda parl\u0131yor."
+  - "<b>Dede Kaplumba\u011Fa:</b> Bir zamanlar seni de bu ekip iyile\u015Ftirmi\u015Fti
+    Kaptan. Bug\xFCn sen y\xFCzlercesine umut oldun."
+  - "Denizler bize emanet. Kurtard\u0131\u011F\u0131n dostlar\u0131 akvaryumunda
+    ziyaret et, hik\xE2yelerini \xF6\u011Fren ve ba\u015Fkalar\u0131na da anlat!"
+  yuklemeIpuclari:
+  - "S\xFCr\xFCn ne kadar kalabal\u0131ksa teslimde o kadar \xE7ok puan kazan\u0131rs\u0131n."
+  - "Denizanas\u0131 s\xFCr\xFCn\xFCn ortas\u0131na de\u011Ferse arkadaki bal\u0131klar
+    ka\xE7ar."
+  - "Art arda toplad\u0131\u011F\u0131n \xE7\xF6pler daha \xE7ok puan verir."
+  - "Soludu\u011Fumuz oksijenin yakla\u015F\u0131k yar\u0131s\u0131 denizlerden gelir."
+  - "\xC7\xF6p\xFCn\xFC geri d\xF6n\xFC\u015F\xFCme atmak bir deniz canl\u0131s\u0131n\u0131
+    kurtarabilir."
+  - "Denizanalar\u0131n\u0131n beyni ve kalbi yoktur."
+  baslangicSkorlari:
+  - ad: Yunus Reis
+    puan: 12500
+  - ad: Mercan
+    puan: 9000
+  - ad: "Yenge\xE7 Yakup"
+    puan: 6500
+  - ad: Midye
+    puan: 4000
+  - ad: Minik Karides
+    puan: 2000
+  kabarcikPatlamasi: {fileID: 891566939186332189, guid: cdf5a64f0ab92e04d8580e2383d65c37, type: 3}
+  parilti: {fileID: 4825444228966727002, guid: 014071ed05cd9504ebb0e0e76d9230d8, type: 3}
+  duman: {fileID: 2986610438743432754, guid: 83336847b07ff8242945e911d490e94e, type: 3}
+  yuzenYazi: {fileID: 5965482082763474966, guid: 99232799f5069c5449848c610542cd92, type: 3}
